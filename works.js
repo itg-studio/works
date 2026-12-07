@@ -1,6 +1,6 @@
-/*h:468b0ce6de*/
+/*h:5efc749fe0*/
 window.WORKS = {
- "updated": "2026-12-07 17:13",
+ "updated": "2026-12-07 20:37",
  "channels": {
   "블로그": "https://blog.naver.com/manwonpc",
   "인스타": "https://www.instagram.com/manwoncard/",
@@ -11,7 +11,7 @@ window.WORKS = {
  },
  "counts": {
   "글": 12,
-  "카드뉴스": 5,
+  "카드뉴스": 4,
   "영상": 6,
   "도구": 11
  },
@@ -211,13 +211,6 @@ window.WORKS = {
    "title": "겨울 장마 언제까지? 지역별 강수량과 주말 폭우 대비 체크 5가지",
    "url": "https://blog.naver.com/manwonpc/224504716384",
    "img": ""
-  },
-  {
-   "type": "카드뉴스",
-   "date": "2026-12-05",
-   "title": "겨울 장마 주말 폭우, 꼭 알아야 할 5가지",
-   "url": "https://www.instagram.com/p/DgjzxX6Eret/",
-   "img": "img/card-943228bb10.jpg"
   },
   {
    "type": "글",
