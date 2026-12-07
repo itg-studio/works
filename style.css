@@ -151,8 +151,8 @@ a.card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(5
 .foot-in { max-width: 1120px; margin: 0 auto; padding: 40px 20px 56px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 .logo-t { margin: 0; font-weight: 800; font-size: 18px; }
 .small-t { margin: 6px 0 0; font-size: 14px; color: var(--sub); }
-.foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; }
-.foot-links a { color: var(--sub); }
+.foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 15px; }
+.foot-links a { color: var(--sub); display: inline-block; padding: 11px 2px; }
 .foot-links a:hover { color: var(--ink); }
 
 /* 나타나기 */
