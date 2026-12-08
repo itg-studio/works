@@ -1,19 +1,18 @@
-/*h:5efc749fe0*/
+/*h:026b9292e2*/
 window.WORKS = {
- "updated": "2026-12-07 20:37",
+ "updated": "2026-12-08 18:10",
  "channels": {
   "블로그": "https://blog.naver.com/manwonpc",
   "인스타": "https://www.instagram.com/manwoncard/",
   "유튜브": "https://www.youtube.com/@manwonpc",
   "스레드": "https://www.threads.com/@manwoncard",
-  "작업실": "https://itg-studio.github.io/",
   "확인페이지": "https://itg-studio.github.io/pc/check.html"
  },
  "counts": {
   "글": 12,
   "카드뉴스": 4,
   "영상": 6,
-  "도구": 11
+  "도구": 10
  },
  "items": [
   {
@@ -128,14 +127,6 @@ window.WORKS = {
    "desc": "항목과 수량을 넣으면 합계·부가세가 바로 계산되는 견적표 예시.",
    "url": "https://itg-studio.github.io/demos/quote.html",
    "img": "img/fixed-56cdfd4fff.jpg"
-  },
-  {
-   "type": "홈페이지",
-   "date": "2026-12-07",
-   "title": "itg 작업실",
-   "desc": "엑셀·파일 정리처럼 반복되는 일을 버튼 한 번으로 바꿔 드리는 작업실 소개 페이지.",
-   "url": "https://itg-studio.github.io/",
-   "img": "img/fixed-9f3bb7f458.jpg"
   },
   {
    "type": "도구",
