@@ -1,9 +1,9 @@
-/*h:026b9292e2*/
+/*h:1ed338a4b8*/
 window.WORKS = {
- "updated": "2026-12-08 18:10",
+ "updated": "2026-12-09 16:45",
  "channels": {
   "블로그": "https://blog.naver.com/manwonpc",
-  "인스타": "https://www.instagram.com/manwoncard/",
+  "인스타": "https://www.instagram.com/book.gyun/",
   "유튜브": "https://www.youtube.com/@manwonpc",
   "스레드": "https://www.threads.com/@manwoncard",
   "확인페이지": "https://itg-studio.github.io/pc/check.html"
